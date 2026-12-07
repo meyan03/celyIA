@@ -135,33 +135,4 @@
   lb.addEventListener('click', function (e) { if (e.target === lb) closeLb(); });
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !lb.hidden) closeLb(); });
 
-  // Formulaire liste d'attente
-  // Aucun envoi serveur pour l'instant : à brancher sur un service d'emailing (voir README).
-  var form = document.getElementById('signup-form');
-  var email = document.getElementById('email');
-  var consent = document.getElementById('consent');
-  var msg = document.getElementById('form-msg');
-  var EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
-
-  form.addEventListener('submit', function (e) {
-    e.preventDefault();
-    msg.className = 'form-msg';
-    var value = email.value.trim();
-    if (!EMAIL_RE.test(value)) {
-      msg.textContent = 'Merci de saisir une adresse email valide.';
-      msg.classList.add('error');
-      email.focus();
-      return;
-    }
-    if (!consent.checked) {
-      msg.textContent = 'Merci de cocher la case de consentement.';
-      msg.classList.add('error');
-      return;
-    }
-    msg.textContent = 'Merci ! Tu seras prévenue dès le lancement de Cely IA ✦';
-    msg.classList.add('ok');
-    form.reset();
-    consent.checked = false;
-    toast('Inscription enregistrée ✦');
-  });
 })();

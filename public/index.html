@@ -8,12 +8,12 @@
   <meta name="theme-color" content="#15120F" />
   <meta property="og:title" content="Cely IA · Ton styliste personnel" />
   <meta property="og:description" content="Ton dressing dans ta poche, et une IA qui compose tes tenues en quelques secondes." />
-  <meta property="og:image" content="assets/img/app-accueil.jpg" />
-  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml" />
+  <meta property="og:image" content="/assets/img/app-accueil.jpg" />
+  <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="assets/css/style.css" />
+  <link rel="stylesheet" href="/assets/css/style.css" />
 </head>
 <body>
 
@@ -32,7 +32,8 @@
         <a href="#securite">Confidentialité</a>
         <a href="#faq">FAQ</a>
       </nav>
-      <a href="#inscription" class="btn btn-gold btn-sm nav-cta">Rejoindre la liste</a>
+      <a href="/connexion" class="nav-login">Se connecter</a>
+      <a href="/inscription" class="btn btn-gold btn-sm nav-cta">Créer mon compte</a>
       <button class="burger" id="burger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="nav-links">
         <span></span><span></span><span></span>
       </button>
@@ -49,11 +50,11 @@
           <h1>Ton style.<br />Ton dressing.<br /><em>Ton IA.</em></h1>
           <p class="lead">Cely IA rassemble toute ta garde-robe dans ta poche et compose en quelques secondes la tenue parfaite, selon la météo, l'occasion et ton style.</p>
           <div class="hero-actions">
-            <a href="#inscription" class="btn btn-gold">Être prévenue du lancement <span aria-hidden="true">→</span></a>
+            <a href="/inscription" class="btn btn-gold">Commencer gratuitement <span aria-hidden="true">→</span></a>
             <a href="#comment" class="btn btn-ghost">Découvrir</a>
           </div>
           <ul class="hero-badges">
-            <li><span class="dot"></span>iOS, Android &amp; Web</li>
+            <li><span class="dot"></span>Sur le web, bientôt sur mobile</li>
             <li><span class="dot"></span>Gratuit jusqu'à 30 pièces</li>
             <li><span class="dot"></span>Données hébergées en UE</li>
           </ul>
@@ -62,7 +63,7 @@
         <div class="hero-visual reveal">
           <div class="halo"></div>
           <div class="phone">
-            <img src="assets/img/app-accueil.jpg" alt="Écran d'accueil de l'application Cely IA : météo du jour, proposition de tenue et inspirations" width="735" height="1600" />
+            <img src="/assets/img/app-accueil.jpg" alt="Écran d'accueil de l'application Cely IA : météo du jour, proposition de tenue et inspirations" width="735" height="1600" />
           </div>
           <div class="float-card fc-1">
             <span class="fc-icon">☀︎</span>
@@ -219,7 +220,7 @@
         </div>
         <figure class="screens-board reveal">
           <button class="zoom" id="zoom-btn" aria-label="Agrandir l'aperçu des écrans">
-            <img src="assets/img/app-ecrans.jpg" alt="Aperçu de l'ensemble des écrans de l'application Cely IA" width="1536" height="1024" loading="lazy" />
+            <img src="/assets/img/app-ecrans.jpg" alt="Aperçu de l'ensemble des écrans de l'application Cely IA" width="1536" height="1024" loading="lazy" />
             <span class="zoom-hint">Agrandir ⤢</span>
           </button>
         </figure>
@@ -253,7 +254,7 @@
               <div class="quota-bar"><span style="width:80%"></span></div>
               <small>24/30 pièces</small>
             </div>
-            <a href="#inscription" class="btn btn-ghost btn-block">Commencer</a>
+            <a href="/inscription" class="btn btn-ghost btn-block">Commencer</a>
           </article>
           <article class="plan plan-premium reveal">
             <span class="ribbon">Premium ✦</span>
@@ -265,7 +266,7 @@
               <li>Tout ce qui est inclus en Gratuit</li>
               <li>Accès en avant-première aux nouveautés</li>
             </ul>
-            <a href="#inscription" class="btn btn-gold btn-block">Je veux Premium</a>
+            <a href="/inscription" class="btn btn-gold btn-block">Je veux Premium</a>
           </article>
         </div>
         <p class="plans-note reveal">Le quota gratuit de 30 pièces compte toutes les méthodes d'ajout (photo, référence, scan).</p>
@@ -317,7 +318,7 @@
         <div class="faq reveal">
           <details>
             <summary>Quand l'application sera-t-elle disponible ?</summary>
-            <p>Une première version est prévue pour début 2027, en France. Inscris-toi sur la liste pour être prévenue dès le lancement.</p>
+            <p>Dès maintenant sur le web, et bientôt sur iPhone et Android. Crée ton compte gratuitement pour commencer.</p>
           </details>
           <details>
             <summary>Sur quels appareils puis-je l'utiliser ?</summary>
@@ -347,19 +348,13 @@
     <section class="section signup" id="inscription">
       <div class="container">
         <div class="signup-card reveal">
-          <p class="eyebrow">Liste d'attente</p>
-          <h2>Sois parmi les premières<br />à essayer Cely IA.</h2>
-          <p class="section-sub">Laisse ton email, on te prévient dès l'ouverture.</p>
-          <form class="signup-form" id="signup-form" novalidate>
-            <label class="sr-only" for="email">Adresse email</label>
-            <input type="email" id="email" name="email" placeholder="ton@email.com" autocomplete="email" required />
-            <button type="submit" class="btn btn-gold">M'inscrire ✦</button>
-          </form>
-          <label class="consent">
-            <input type="checkbox" id="consent" required />
-            <span>J'accepte d'être contactée au sujet du lancement de Cely IA. Désinscription possible à tout moment.</span>
-          </label>
-          <p class="form-msg" id="form-msg" role="status"></p>
+          <p class="eyebrow">Prête ?</p>
+          <h2>Ton styliste personnel<br />t'attend.</h2>
+          <p class="section-sub">Crée ton compte gratuitement et compose ta première tenue en quelques minutes.</p>
+          <div class="hero-actions" style="justify-content:center">
+            <a href="/inscription" class="btn btn-gold">Créer mon compte ✦</a>
+            <a href="/connexion" class="btn btn-ghost">J'ai déjà un compte</a>
+          </div>
         </div>
       </div>
     </section>
@@ -374,6 +369,7 @@
       </div>
       <nav class="footer-links" aria-label="Liens de pied de page">
         <a href="#fonctionnalites">Fonctionnalités</a>
+        <a href="/connexion">Se connecter</a>
         <a href="#tarifs">Tarifs</a>
         <a href="#securite">Confidentialité</a>
         <a href="#faq">FAQ</a>
@@ -385,11 +381,11 @@
   <!-- Lightbox -->
   <div class="lightbox" id="lightbox" hidden>
     <button class="lb-close" id="lb-close" aria-label="Fermer">×</button>
-    <img src="assets/img/app-ecrans.jpg" alt="Aperçu agrandi des écrans de l'application Cely IA" />
+    <img src="/assets/img/app-ecrans.jpg" alt="Aperçu agrandi des écrans de l'application Cely IA" />
   </div>
 
   <div id="toast" role="status" aria-live="polite"></div>
 
-  <script src="assets/js/main.js" defer></script>
+  <script src="/assets/js/main.js" defer></script>
 </body>
 </html>
