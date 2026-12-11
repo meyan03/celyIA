@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cely IA · Ton styliste personnel</title>
+  <meta name="description" content="Cely IA centralise ta garde-robe et compose en quelques secondes la tenue parfaite selon la météo, l'occasion et ton style." />
+  <meta name="theme-color" content="#15120F" />
+  <meta property="og:title" content="Cely IA · Ton styliste personnel" />
+  <meta property="og:description" content="Ton dressing dans ta poche, et une IA qui compose tes tenues en quelques secondes." />
+  <meta property="og:image" content="/assets/img/app-accueil.jpg" />
+  <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/assets/css/style.css" />
+</head>
+<body>
+
+  <!-- Navigation -->
+  <header class="nav" id="nav">
+    <div class="container nav-inner">
+      <a href="#top" class="logo" aria-label="Cely IA, accueil">
+        <span class="logo-name">Cely IA</span>
+        <span class="logo-tag">Ton styliste personnel <span class="spark">✦</span></span>
+      </a>
+      <nav class="nav-links" id="nav-links" aria-label="Navigation principale">
+        <a href="#fonctionnalites">Fonctionnalités</a>
+        <a href="#comment">Comment ça marche</a>
+        <a href="#ecrans">L'application</a>
+        <a href="#tarifs">Tarifs</a>
+        <a href="#securite">Confidentialité</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <a href="/connexion" class="nav-login">Se connecter</a>
+      <a href="/inscription" class="btn btn-gold btn-sm nav-cta">Créer mon compte</a>
+      <button class="burger" id="burger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="nav-links">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-text reveal">
+          <p class="eyebrow">Dressing intelligent · assisté par IA</p>
+          <h1>Ton style.<br />Ton dressing.<br /><em>Ton IA.</em></h1>
+          <p class="lead">Cely IA rassemble toute ta garde-robe dans ta poche et compose en quelques secondes la tenue parfaite, selon la météo, l'occasion et ton style.</p>
+          <div class="hero-actions">
+            <a href="/inscription" class="btn btn-gold">Commencer gratuitement <span aria-hidden="true">→</span></a>
+            <a href="#comment" class="btn btn-ghost">Découvrir</a>
+          </div>
+          <ul class="hero-badges">
+            <li><span class="dot"></span>Sur le web, bientôt sur mobile</li>
+            <li><span class="dot"></span>Gratuit jusqu'à 30 pièces</li>
+            <li><span class="dot"></span>Données hébergées en UE</li>
+          </ul>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="halo"></div>
+          <div class="phone">
+            <img src="/assets/img/app-accueil.jpg" alt="Écran d'accueil de l'application Cely IA : météo du jour, proposition de tenue et inspirations" width="735" height="1600" />
+          </div>
+          <div class="float-card fc-1">
+            <span class="fc-icon">☀︎</span>
+            <div><strong>24°C · Paris</strong><small>Tenue du jour prête</small></div>
+          </div>
+          <div class="float-card fc-2">
+            <span class="fc-icon">✦</span>
+            <div><strong>Look chic</strong><small>Blazer beige · pantalon crème</small></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Problème -->
+    <section class="section problem">
+      <div class="container">
+        <div class="section-head center reveal">
+          <p class="eyebrow">Le constat</p>
+          <h2>Un placard plein,<br />et « rien à se mettre ».</h2>
+        </div>
+        <div class="problem-grid">
+          <article class="problem-card reveal">
+            <span class="num">01</span>
+            <h3>Du temps perdu</h3>
+            <p>Chaque matin, des minutes à hésiter devant le miroir pour choisir une tenue.</p>
+          </article>
+          <article class="problem-card reveal">
+            <span class="num">02</span>
+            <h3>Des pièces oubliées</h3>
+            <p>Des vêtements qu'on aime, rangés au fond du placard, qu'on ne porte jamais.</p>
+          </article>
+          <article class="problem-card reveal">
+            <span class="num">03</span>
+            <h3>Des achats en double</h3>
+            <p>Sans vue d'ensemble, on rachète des pièces qu'on possède déjà.</p>
+          </article>
+        </div>
+        <p class="problem-answer reveal">Cely IA connaît <em>tout</em> ton dressing, et t'aide à en tirer le meilleur.</p>
+      </div>
+    </section>
+
+    <!-- Fonctionnalités -->
+    <section class="section" id="fonctionnalites">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Fonctionnalités</p>
+          <h2>Un styliste personnel,<br />toujours avec toi.</h2>
+          <p class="section-sub">Le moins de manipulations possible : l'IA reconnaît, classe et associe tes vêtements pour toi.</p>
+        </div>
+
+        <div class="features">
+          <article class="feature reveal">
+            <div class="f-icon">
+              <svg viewBox="0 0 24 24"><path d="M12 7a2 2 0 1 1 2-2M12 7v2l9 6.5a1 1 0 0 1-.6 1.8H3.6a1 1 0 0 1-.6-1.8L12 9"/></svg>
+            </div>
+            <h3>Ton dressing numérique</h3>
+            <p>Prends tes vêtements en photo : l'IA reconnaît le type de pièce et la classe par saison, style, couleur, occasion et matière.</p>
+          </article>
+          <article class="feature reveal">
+            <div class="f-icon">
+              <svg viewBox="0 0 24 24"><path d="M12 3l1.8 4.7L18.5 9.5l-4.7 1.8L12 16l-1.8-4.7L5.5 9.5l4.7-1.8z"/><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z"/></svg>
+            </div>
+            <h3>Des tenues générées par l'IA</h3>
+            <p>Travail, soirée, vacances, quotidien : plusieurs propositions adaptées à l'occasion, à la météo du jour et à ton profil de style.</p>
+          </article>
+          <article class="feature reveal">
+            <div class="f-icon">
+              <svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>
+            </div>
+            <h3>Ta semaine planifiée</h3>
+            <p>Organise tes tenues du lundi au dimanche et pars l'esprit léger chaque matin.</p>
+          </article>
+          <article class="feature reveal">
+            <div class="f-icon">
+              <svg viewBox="0 0 24 24"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8L12 21l8.8-8.6a5.5 5.5 0 0 0 0-7.8z"/></svg>
+            </div>
+            <h3>Un onboarding qui te ressemble</h3>
+            <p>Un questionnaire guidé et visuel : couleurs préférées, coupes, priorités, budget, morphologie. L'IA apprend ton style dès le départ.</p>
+          </article>
+          <article class="feature reveal">
+            <div class="f-icon">
+              <svg viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5M12 7v5l3 2"/></svg>
+            </div>
+            <h3>Tes pièces oubliées, remises en avant</h3>
+            <p>Cely IA te suggère régulièrement les vêtements que tu n'as pas portés depuis longtemps.</p>
+          </article>
+          <article class="feature reveal">
+            <div class="f-icon">
+              <svg viewBox="0 0 24 24"><path d="M4 8a2 2 0 0 1 2-2h2l1.5-2h5L16 6h2a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2z"/><circle cx="12" cy="13" r="3.5"/></svg>
+            </div>
+            <h3>Ajout ultra-rapide</h3>
+            <p>Photo, galerie ou référence : et dès l'inscription, photographie en une fois les pièces que tu portes le plus pour démarrer.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Comment ça marche -->
+    <section class="section how" id="comment">
+      <div class="container">
+        <div class="section-head center reveal">
+          <p class="eyebrow">Comment ça marche</p>
+          <h2>Trois étapes, et c'est prêt.</h2>
+        </div>
+        <ol class="steps">
+          <li class="step reveal">
+            <span class="step-num">1</span>
+            <h3>Dis-nous qui tu es</h3>
+            <p>Réponds à quelques questions sur ton style, tes couleurs, tes coupes préférées et tes incontournables.</p>
+          </li>
+          <li class="step reveal">
+            <span class="step-num">2</span>
+            <h3>Photographie ton dressing</h3>
+            <p>L'IA analyse chaque photo, reconnaît la pièce, sa couleur, sa matière, et la range au bon endroit. Tu peux toujours ajuster.</p>
+          </li>
+          <li class="step reveal">
+            <span class="step-num">3</span>
+            <h3>Laisse Cely IA composer</h3>
+            <p>Choisis une occasion : tu reçois plusieurs looks, à porter aujourd'hui ou à planifier pour la semaine.</p>
+          </li>
+        </ol>
+
+        <!-- Démo interactive -->
+        <div class="demo reveal" id="demo">
+          <div class="demo-left">
+            <h3>Essaie : pour quelle occasion ?</h3>
+            <div class="chips" role="group" aria-label="Choisir une occasion">
+              <button class="chip active" data-occasion="travail">Travail</button>
+              <button class="chip" data-occasion="soiree">Soirée</button>
+              <button class="chip" data-occasion="vacances">Vacances</button>
+              <button class="chip" data-occasion="quotidien">Quotidien</button>
+            </div>
+            <p class="demo-weather"><span>☀︎</span> 24°C · ensoleillé</p>
+            <button class="btn btn-gold" id="demo-generate">Composer ma tenue <span aria-hidden="true">✦</span></button>
+          </div>
+          <div class="demo-right">
+            <div class="look" id="demo-look" aria-live="polite">
+              <p class="look-title" id="look-title">Look chic</p>
+              <p class="look-sub" id="look-sub">Parfait pour une journée au bureau.</p>
+              <ul class="look-items" id="look-items"></ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Écrans -->
+    <section class="section screens" id="ecrans">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">L'application</p>
+          <h2>Pensée dans les moindres détails.</h2>
+          <p class="section-sub">Un univers minimaliste et raffiné, de l'onboarding à la valise, en passant par le planning et l'analyse de ton dressing.</p>
+        </div>
+        <figure class="screens-board reveal">
+          <button class="zoom" id="zoom-btn" aria-label="Agrandir l'aperçu des écrans">
+            <img src="/assets/img/app-ecrans.jpg" alt="Aperçu de l'ensemble des écrans de l'application Cely IA" width="1536" height="1024" loading="lazy" />
+            <span class="zoom-hint">Agrandir ⤢</span>
+          </button>
+        </figure>
+        <ul class="screens-tags reveal">
+          <li>Onboarding style</li><li>Mon dressing</li><li>Analyse IA d'un vêtement</li><li>Tenues pour toi</li>
+          <li>Planning</li><li>Ma valise</li><li>Favoris</li><li>Chat avec l'IA</li><li>Statistiques</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Tarifs -->
+    <section class="section" id="tarifs">
+      <div class="container">
+        <div class="section-head center reveal">
+          <p class="eyebrow">Tarifs</p>
+          <h2>Commence gratuitement.</h2>
+          <p class="section-sub">Passe à Premium quand ton dressing grandit.</p>
+        </div>
+        <div class="plans">
+          <article class="plan reveal">
+            <h3>Gratuit</h3>
+            <p class="price">0 €<span> / mois</span></p>
+            <p class="plan-desc">Pour découvrir Cely IA.</p>
+            <ul>
+              <li>Jusqu'à 30 pièces dans ton dressing</li>
+              <li>Reconnaissance des vêtements par IA</li>
+              <li>Génération de tenues</li>
+              <li>Planification de la semaine</li>
+            </ul>
+            <div class="quota" aria-label="Exemple de compteur : 24 pièces sur 30">
+              <div class="quota-bar"><span style="width:80%"></span></div>
+              <small>24/30 pièces</small>
+            </div>
+            <a href="/inscription" class="btn btn-ghost btn-block">Commencer</a>
+          </article>
+          <article class="plan plan-premium reveal">
+            <span class="ribbon">Premium ✦</span>
+            <h3>Premium</h3>
+            <p class="price">3,99 €<span> / mois</span></p>
+            <p class="plan-desc">Pour un dressing sans limite.</p>
+            <ul>
+              <li>Pièces illimitées</li>
+              <li>Tout ce qui est inclus en Gratuit</li>
+              <li>Accès en avant-première aux nouveautés</li>
+            </ul>
+            <a href="/inscription" class="btn btn-gold btn-block">Je veux Premium</a>
+          </article>
+        </div>
+        <p class="plans-note reveal">Le quota gratuit de 30 pièces compte toutes les méthodes d'ajout (photo, référence, scan).</p>
+      </div>
+    </section>
+
+    <!-- Bientôt -->
+    <section class="section soon">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Bientôt dans Cely IA</p>
+          <h2>Et ce n'est que le début.</h2>
+        </div>
+        <div class="soon-grid">
+          <article class="soon-card reveal"><h3>Valise intelligente</h3><p>Ta valise préparée selon ta destination et la météo prévue.</p></article>
+          <article class="soon-card reveal"><h3>Coût par porté</h3><p>Fréquence d'utilisation de chaque pièce et coût réel par utilisation.</p></article>
+          <article class="soon-card reveal"><h3>Chat avec ton styliste</h3><p>Pose tes questions de style à l'IA, comme à une amie experte.</p></article>
+          <article class="soon-card reveal"><h3>Plusieurs portés</h3><p>Une même pièce, plusieurs façons de l'associer.</p></article>
+          <article class="soon-card reveal"><h3>Recommandations d'achat</h3><p>Les pièces qui compléteraient vraiment ton dressing.</p></article>
+          <article class="soon-card reveal"><h3>Scan code-barres</h3><p>Ajoute un vêtement neuf en scannant son étiquette.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sécurité -->
+    <section class="section security" id="securite">
+      <div class="container security-grid">
+        <div class="reveal">
+          <p class="eyebrow">Confidentialité</p>
+          <h2>Ton dressing est privé.<br />Il le reste.</h2>
+          <p class="section-sub">Tes photos et tes habitudes sont des données personnelles. La sécurité est pensée dès la conception de Cely IA, pas ajoutée à la fin.</p>
+        </div>
+        <ul class="security-list reveal">
+          <li><strong>Chiffrement</strong><span>Données chiffrées en transit (HTTPS/TLS) et au repos, photos comprises.</span></li>
+          <li><strong>Conforme RGPD</strong><span>Hébergement en Union européenne et consentement explicite pour l'analyse de tes photos.</span></li>
+          <li><strong>Tu gardes la main</strong><span>Export de tes données et suppression de ton compte à tout moment.</span></li>
+          <li><strong>Compte protégé</strong><span>Mots de passe hachés, sessions sécurisées et authentification multifacteur en option.</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section" id="faq">
+      <div class="container narrow">
+        <div class="section-head center reveal">
+          <p class="eyebrow">FAQ</p>
+          <h2>Questions fréquentes</h2>
+        </div>
+        <div class="faq reveal">
+          <details>
+            <summary>Quand l'application sera-t-elle disponible ?</summary>
+            <p>Dès maintenant sur le web, et bientôt sur iPhone et Android. Crée ton compte gratuitement pour commencer.</p>
+          </details>
+          <details>
+            <summary>Sur quels appareils puis-je l'utiliser ?</summary>
+            <p>Sur iPhone, Android et sur le web. Ton dressing est synchronisé entre tous tes appareils.</p>
+          </details>
+          <details>
+            <summary>Dois-je photographier tout mon dressing ?</summary>
+            <p>Non. Commence par les pièces que tu portes le plus : Cely IA peut déjà composer des tenues avec quelques vêtements, et tu complètes au fil du temps.</p>
+          </details>
+          <details>
+            <summary>Et si l'IA se trompe sur un vêtement ?</summary>
+            <p>Tu peux toujours corriger le type, la couleur ou la matière d'une pièce en un geste.</p>
+          </details>
+          <details>
+            <summary>Que se passe-t-il quand j'atteins 30 pièces ?</summary>
+            <p>Tu gardes toutes tes pièces et toutes les fonctionnalités. Pour en ajouter davantage, tu peux passer à Premium pour 3,99 € par mois.</p>
+          </details>
+          <details>
+            <summary>Que deviennent mes photos ?</summary>
+            <p>Elles sont chiffrées, hébergées en Union européenne et ne servent qu'à faire fonctionner ton dressing. Tu peux les exporter ou les supprimer à tout moment.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Inscription -->
+    <section class="section signup" id="inscription">
+      <div class="container">
+        <div class="signup-card reveal">
+          <p class="eyebrow">Prête ?</p>
+          <h2>Ton styliste personnel<br />t'attend.</h2>
+          <p class="section-sub">Crée ton compte gratuitement et compose ta première tenue en quelques minutes.</p>
+          <div class="hero-actions" style="justify-content:center">
+            <a href="/inscription" class="btn btn-gold">Créer mon compte ✦</a>
+            <a href="/connexion" class="btn btn-ghost">J'ai déjà un compte</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <span class="logo-name">Cely IA</span>
+        <p class="footer-tag">Ton styliste personnel <span class="spark">✦</span></p>
+      </div>
+      <nav class="footer-links" aria-label="Liens de pied de page">
+        <a href="#fonctionnalites">Fonctionnalités</a>
+        <a href="/connexion">Se connecter</a>
+        <a href="#tarifs">Tarifs</a>
+        <a href="#securite">Confidentialité</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <p class="footer-copy">© <span id="year">2026</span> Cely IA · Conçu par SWA Tech</p>
+    </div>
+  </footer>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox" hidden>
+    <button class="lb-close" id="lb-close" aria-label="Fermer">×</button>
+    <img src="/assets/img/app-ecrans.jpg" alt="Aperçu agrandi des écrans de l'application Cely IA" />
+  </div>
+
+  <div id="toast" role="status" aria-live="polite"></div>
+
+  <script src="/assets/js/main.js" defer></script>
+</body>
+</html>
